@@ -105,7 +105,8 @@ static char const* getHalFileName() {
 
         switch(nqx_info.info.chip_type) {
 
-            case NQ310_ID:
+            case PN553_ID_A0:
+            case NQ310_ID: // ALSO PN553 B0
             case NQ210_ID:
             case NQ440_ID: // ALSO NQ330
             case NQ220_ID:

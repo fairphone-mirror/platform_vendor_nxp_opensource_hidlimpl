@@ -29,7 +29,8 @@
 
 #define NQX_FILE_NAME "nfc_nci.nqx.default.hw.so"
 #define SN100X_FILE_NAME "nfc_nci.sn100.default.hw.so"
-#define NQ310_ID 0x41
+#define PN553_ID_A0 0x40
+#define NQ310_ID 0x41 // Also PN553 B0
 #define NQ210_ID 0x48
 #define NQ440_ID 0x51 // Also NQ330
 #define NQ220_ID 0x58
